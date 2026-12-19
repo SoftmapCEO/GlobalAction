@@ -27,6 +27,39 @@
 
 ---
 
+## Live 3D Game Lobby Showcase — Four Official Maps
+
+Port Harbor, Mars Ares Nova, 64 km² Island, and AI Smart Farm each render their own live 3D lobby showcase—swap maps, operators, squad modes (Solo / Duo / Squad), and jump straight into the Open-Air Concert, Interplanetary Flight, or AI MCP. All four screenshots below are unmodified real mobile captures (`2376×1080`):
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="./images/lobby-port.jpg" alt="Port Harbor Live 3D Game Lobby Screenshot" width="100%" />
+      <h4>01 · Port Harbor Lobby</h4>
+      <p>Live coastal harbor 3D lobby with shipping containers, airdrop crates, and a tactical jeep—orbit your operator in 3D and queue directly for real-time matches.</p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="./images/lobby-mars.jpg" alt="Mars Ares Nova Live 3D Game Lobby Screenshot" width="100%" />
+      <h4>02 · Mars Ares Nova Lobby (0.38G)</h4>
+      <p>Red Martian ridges, crystal geodesic biodomes, holographic planet globe, and Starship launch tower staged live behind your operator.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="./images/lobby-island.jpg" alt="64 km² Island Live 3D Game Lobby Screenshot" width="100%" />
+      <h4>03 · 64 km² Island Lobby</h4>
+      <p>Framed by a red-blue supply airdrop, brick outpost, tactical sandbags, steel suspension bridge, and alpine hills for 100-player dual-island matches.</p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="./images/lobby-farm.jpg" alt="AI Smart Farm Live 3D Game Lobby Screenshot" width="100%" />
+      <h4>04 · AI Smart Farm Lobby</h4>
+      <p>Sunlit weapon-free agricultural showcase set beside golden wheat plots, pumpkins, dispatch barn, water tower, autonomous tractor, and sunflowers.</p>
+    </td>
+  </tr>
+</table>
+
+---
+
 ## 1. Four Flagship AI Pillars
 
 ### 01 · AI Plays Live While Commentating Every Move
