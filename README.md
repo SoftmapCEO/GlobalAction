@@ -34,24 +34,24 @@ Port Harbor, Mars Ares Nova, 64 km² Island, and AI Smart Farm each render their
 <table>
   <tr>
     <td width="50%" valign="top">
-      <img src="./images/lobby-port.jpg" alt="Port Harbor Live 3D Game Lobby Screenshot" width="100%" />
+      <img src="./images/lobby-port-en.jpg" alt="Port Harbor Live 3D Game Lobby Screenshot" width="100%" />
       <h4>01 · Port Harbor Lobby</h4>
       <p>Live coastal harbor 3D lobby with shipping containers, airdrop crates, and a tactical jeep—orbit your operator in 3D and queue directly for real-time matches.</p>
     </td>
     <td width="50%" valign="top">
-      <img src="./images/lobby-mars.jpg" alt="Mars Ares Nova Live 3D Game Lobby Screenshot" width="100%" />
+      <img src="./images/lobby-mars-en.jpg" alt="Mars Ares Nova Live 3D Game Lobby Screenshot" width="100%" />
       <h4>02 · Mars Ares Nova Lobby (0.38G)</h4>
       <p>Red Martian ridges, crystal geodesic biodomes, holographic planet globe, and Starship launch tower staged live behind your operator.</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <img src="./images/lobby-island.jpg" alt="64 km² Island Live 3D Game Lobby Screenshot" width="100%" />
+      <img src="./images/lobby-island-en.jpg" alt="64 km² Island Live 3D Game Lobby Screenshot" width="100%" />
       <h4>03 · 64 km² Island Lobby</h4>
       <p>Framed by a red-blue supply airdrop, brick outpost, tactical sandbags, steel suspension bridge, and alpine hills for 100-player dual-island matches.</p>
     </td>
     <td width="50%" valign="top">
-      <img src="./images/lobby-farm.jpg" alt="AI Smart Farm Live 3D Game Lobby Screenshot" width="100%" />
+      <img src="./images/lobby-farm-en.jpg" alt="AI Smart Farm Live 3D Game Lobby Screenshot" width="100%" />
       <h4>04 · AI Smart Farm Lobby</h4>
       <p>Sunlit weapon-free agricultural showcase set beside golden wheat plots, pumpkins, dispatch barn, water tower, autonomous tractor, and sunflowers.</p>
     </td>
@@ -82,7 +82,7 @@ No canned emote library required: AI composes custom keyframe trajectories (up t
 On the coastal open-air concert stage built live in Port Harbor, **11 global AI foundation-model founders** perform together on their signature instruments. **Every single instrument on stage is genuinely playable**, and players can **import real Steinberg Cubase projects** to hear the live stage instruments and founder band perform their own compositions.
 
 <p align="center">
-  <img src="./images/concert-stage.jpg" alt="Real mobile in-game capture of the GlobalAction Open-Air Music Concert stage with 11 AI founders performing live" width="100%" />
+  <img src="./images/concert-stage-en.jpg" alt="Real mobile in-game capture of the GlobalAction Open-Air Music Concert stage with 11 AI founders performing live" width="100%" />
   <br />
   <sub>Unmodified real mobile screenshot (2376×1080 native): showcasing the coastal open-air concert stage, all 11 AI foundation-model founders performing, top director console & audio controls, and the bottom performer focus bar.</sub>
 </p>
