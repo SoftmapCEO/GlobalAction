@@ -160,5 +160,7 @@ Tap **Cubase Project** to drag-and-drop or select your own music arrangements. T
 ---
 
 <div align="center">
-  <sub>This repository hosts visual showcase documentation only (<code>README.md</code>, <code>README.zh-CN.md</code> &amp; <code>images/</code>) and contains no website or game source code. Official domain: <a href="https://globalaction.asoftmap.com/">https://globalaction.asoftmap.com/</a></sub>
+  <sub>This repository hosts visual showcase documentation only (<code>README.md</code>, <code>README.zh-CN.md</code> &amp; <code>images/</code>) and contains no website or game source code.<br />
+  Licensed under <a href="./LICENSE"><strong>CC BY-NC-ND 4.0</strong></a> (Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International) — free to share with attribution, no commercial use, no derivatives.<br />
+  Official domain: <a href="https://globalaction.asoftmap.com/">https://globalaction.asoftmap.com/</a></sub>
 </div>

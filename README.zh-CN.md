@@ -160,5 +160,7 @@
 ---
 
 <div align="center">
-  <sub>本仓库仅包含官网展示图文内容（<code>README.md</code>、<code>README.zh-CN.md</code> 与展示图片），不含网站与游戏源码。唯一正式公网域名：<a href="https://globalaction.asoftmap.com/">https://globalaction.asoftmap.com/</a></sub>
+  <sub>本仓库仅包含官网展示图文内容（<code>README.md</code>、<code>README.zh-CN.md</code> 与展示图片），不含网站与游戏源码。<br />
+  本仓库内容采用 <a href="./LICENSE"><strong>CC BY-NC-ND 4.0</strong></a>（署名-非商业性使用-禁止演绎 4.0 国际）协议发布：允许注明出处后免费转发宣传，禁止商业用途，禁止修改与二次演绎。<br />
+  唯一正式公网域名：<a href="https://globalaction.asoftmap.com/">https://globalaction.asoftmap.com/</a></sub>
 </div>
